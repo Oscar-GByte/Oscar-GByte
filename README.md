@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello there 👋
 
-<!--
-**Oscar-GByte/Oscar-GByte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💪**Estudiante de Ingeniería en Sistemas Informáticos**
 
-Here are some ideas to get you started:
+🧠**Futuro Hijo de la Minerva!**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐**Encomendado en el mundo del Desarrollo Web Fullstack**
+
+🚬**Amante del cine**
+
+## Repertorio de Tecnologías
+
+🔵**Java Intermedio (JavaFx, Java Swing)**
+
+🔵**SQL Intermedio (PostgreSQL)**
+
+🔵**C/C++ Intermedio (Estructuras de datos, manejo de punteros, Librería OpenCV)**
+
+🔵**C# Intermedio (Windows Form)**
+
+🔵**HTML/CSS Avanzado**
+
+🔵**JS Básico**
