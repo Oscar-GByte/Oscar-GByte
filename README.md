@@ -30,5 +30,8 @@
 
 ## :zap: Actividad Reciente
 <!--RECENT_ACTIVITY:start-->
-
+1. ⭐ Starred [Oscar-GByte/gitignore](https://github.com/Oscar-GByte/gitignore)<br>
+2. 🔱 Forked [Oscar-GByte/gitignore](https://github.com/Oscar-GByte/gitignore) from [github/gitignore](https://github.com/github/gitignore)<br>
+3. ⭐ Starred [Oscar-GByte/git-github](https://github.com/Oscar-GByte/git-github)<br>
+4. 🔱 Forked [Oscar-GByte/git-github](https://github.com/Oscar-GByte/git-github) from [platzi/git-github](https://github.com/platzi/git-github)<br>
 <!--RECENT_ACTIVITY:end-->
