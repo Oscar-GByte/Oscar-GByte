@@ -1,4 +1,4 @@
-# Hello there 👋
+# Hola! Soy Oscar García 👋
 
 💪**Estudiante de Ingeniería en Sistemas Informáticos**
 
@@ -8,7 +8,7 @@
 
 🚬**Amante del cine**
 
-## Repertorio de Tecnologías
+## Hablemos de tecnologías:
 
 🔵**Java Intermedio (JavaFx, Java Swing)**
 
@@ -18,6 +18,11 @@
 
 🔵**C# Intermedio (Windows Form)**
 
-🔵**HTML/CSS Avanzado**
+🔵**HTML/CSS Avanzado (Tailwind CSS)**
 
 🔵**JS Básico**
+
+## :zap: Actividad Reciente
+<!--START_SECTION:activity-->
+
+<!--END_SECTION:activity-->
