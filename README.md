@@ -1,8 +1,8 @@
-<!--HI:hello-->
+<!--HI:start-->
 # Hola! Soy Oscar García 👋
-<!--HI:hello-->
+<!--HI:end-->
 
-<!--INFO:general_info-->
+<!--GENERAL_INFO:start-->
 💪**Estudiante de Ingeniería en Sistemas Informáticos**
 
 🧠**Futuro Hijo de la Minerva!**
@@ -10,9 +10,9 @@
 🌐**Encomendado en el mundo del Desarrollo Web Fullstack**
 
 🚬**Amante del cine**
-<!--INFO:general_info-->
+<!--GENERAL_INFO:end-->
 
-<!--TECHNOLOGY:technologies-->
+<!--TECHNOLOGY:start-->
 ## Hablemos de tecnologías:
 
 🔵**Java Intermedio (JavaFx, Java Swing)**
@@ -26,9 +26,9 @@
 🔵**HTML/CSS Avanzado (Tailwind CSS)**
 
 🔵**JS Básico**
-<!--TECHNOLOGY:technologies-->
+<!--TECHNOLOGY:end-->
 
 ## :zap: Actividad Reciente
-<!--RECENT_ACTIVITY:activity-->
+<!--RECENT_ACTIVITY:start-->
 
-<!--RECENT_ACTIVITY:activity-->
+<!--RECENT_ACTIVITY:end-->
