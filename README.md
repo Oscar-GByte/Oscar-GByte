@@ -30,8 +30,9 @@
 
 ## :zap: Actividad Reciente
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [Oscar-GByte/gitignore](https://github.com/Oscar-GByte/gitignore)<br>
-2. 🔱 Forked [Oscar-GByte/gitignore](https://github.com/Oscar-GByte/gitignore) from [github/gitignore](https://github.com/github/gitignore)<br>
-3. ⭐ Starred [Oscar-GByte/git-github](https://github.com/Oscar-GByte/git-github)<br>
-4. 🔱 Forked [Oscar-GByte/git-github](https://github.com/Oscar-GByte/git-github) from [platzi/git-github](https://github.com/platzi/git-github)<br>
+1. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+2. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+3. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+4. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+5. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
 <!--RECENT_ACTIVITY:end-->
