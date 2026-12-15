@@ -9,7 +9,10 @@
 
 🌐**Encomendado en el mundo del Desarrollo Web Fullstack**
 
-🚬**Amante del cine**
+🚬**Consumidor Cinematográfico**
+
+🎮**Fanático de los videojuegos y la música (*La combinación perfecta*)**
+
 <!--GENERAL_INFO:end-->
 
 <!--TECHNOLOGY:start-->
