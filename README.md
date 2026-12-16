@@ -20,9 +20,9 @@
 
 🔵**Java Intermedio (JavaFx, Java Swing)**
 
-🔵**SQL Intermedio (PostgreSQL)**
+🔵**SQL Intermedio (PostgreSQL: Diagramas EER, Normalización, Seguridad.)**
 
-🔵**C/C++ Intermedio (Estructuras de datos, manejo de punteros, Librería OpenCV)**
+🔵**C/C++ Intermedio (Estructuras de datos, manejo de memoria, Librería OpenCV)**
 
 🔵**C# Intermedio (Windows Form)**
 
