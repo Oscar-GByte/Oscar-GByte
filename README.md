@@ -18,9 +18,11 @@
 <!--TECHNOLOGY:start-->
 ## Hablemos de tecnologías:
 
-🔵**Java Intermedio (JavaFx, Java Swing, Manejo de Streams)**
+🔵**Java Intermedio (JavaFx, Java Swing, Manejo de Streams, JDBC)**
 
 🔵**SQL Intermedio (PostgreSQL: Diagramas EER, Normalización, Seguridad.)**
+
+🔵**No SQL Básico (MongoDB)**
 
 🔵**C/C++ Intermedio (Estructuras de datos, manejo de memoria, Librería OpenCV)**
 
