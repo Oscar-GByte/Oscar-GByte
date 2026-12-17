@@ -18,7 +18,7 @@
 <!--TECHNOLOGY:start-->
 ## Hablemos de tecnologías:
 
-🔵**Java Intermedio (JavaFx, Java Swing)**
+🔵**Java Intermedio (JavaFx, Java Swing, Manejo de Streams)**
 
 🔵**SQL Intermedio (PostgreSQL: Diagramas EER, Normalización, Seguridad.)**
 
@@ -26,7 +26,7 @@
 
 🔵**C# Intermedio (Windows Form)**
 
-🔵**HTML/CSS Avanzado (Tailwind CSS)**
+🔵**HTML/CSS Avanzado (Tailwind CSS, SCSS)**
 
 🔵**JS Básico**
 <!--TECHNOLOGY:end-->
