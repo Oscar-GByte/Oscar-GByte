@@ -35,8 +35,8 @@
 
 ## :zap: Actividad Reciente
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [Oscar-GByte/diseno-para-programadores](https://github.com/Oscar-GByte/diseno-para-programadores) from [mssroboto/diseno-para-programadores](https://github.com/mssroboto/diseno-para-programadores)<br>
-2. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+1. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+2. 🔱 Forked [Oscar-GByte/diseno-para-programadores](https://github.com/Oscar-GByte/diseno-para-programadores) from [mssroboto/diseno-para-programadores](https://github.com/mssroboto/diseno-para-programadores)<br>
 3. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
 4. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
 5. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
