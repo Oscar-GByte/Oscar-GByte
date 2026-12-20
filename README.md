@@ -20,7 +20,7 @@
 
 🔵**Java Intermedio (JavaFx, Java Swing, Manejo de Streams, JDBC)**
 
-🔵**SQL Intermedio (PostgreSQL: Diagramas EER, Normalización, Seguridad.)**
+🔵**SQL Intermedio/Avanzado (PostgreSQL: Diagramas EER, Normalización, Encriptación, Manejo de concurrencia)**
 
 🔵**No SQL Básico (MongoDB)**
 
