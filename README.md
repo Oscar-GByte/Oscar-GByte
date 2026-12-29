@@ -35,9 +35,9 @@
 
 ## :zap: Actividad Reciente
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [HeyPuter/everything](https://github.com/HeyPuter/everything)<br>
-2. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
-3. ⭐ Starred [NVIDIA/garak](https://github.com/NVIDIA/garak)<br>
-4. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
-5. 💪 Opened PR [#1](undefined) in [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+1. ⭐ Starred [fursonek/smooth](https://github.com/fursonek/smooth)<br>
+2. ⭐ Starred [HeyPuter/everything](https://github.com/HeyPuter/everything)<br>
+3. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
+4. ⭐ Starred [NVIDIA/garak](https://github.com/NVIDIA/garak)<br>
+5. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
 <!--RECENT_ACTIVITY:end-->
