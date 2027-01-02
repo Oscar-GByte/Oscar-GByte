@@ -35,9 +35,9 @@
 
 ## :zap: Actividad Reciente
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)<br>
-2. ⭐ Starred [fursonek/smooth](https://github.com/fursonek/smooth)<br>
-3. ⭐ Starred [HeyPuter/everything](https://github.com/HeyPuter/everything)<br>
-4. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
-5. ⭐ Starred [NVIDIA/garak](https://github.com/NVIDIA/garak)<br>
+1. ⭐ Starred [CapSoftware/Cap](https://github.com/CapSoftware/Cap)<br>
+2. ⭐ Starred [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)<br>
+3. ⭐ Starred [fursonek/smooth](https://github.com/fursonek/smooth)<br>
+4. ⭐ Starred [HeyPuter/everything](https://github.com/HeyPuter/everything)<br>
+5. ⬆️ Pushed undefined commit(s) to [Oscar-GByte/Oscar-GByte](https://github.com/Oscar-GByte/Oscar-GByte)<br>
 <!--RECENT_ACTIVITY:end-->
